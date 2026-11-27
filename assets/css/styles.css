@@ -610,6 +610,9 @@ address {
 .site-footer p {
   margin: 0;
 }
+.site-footer a {
+  color: var(--color-on-brand);
+}
 
 /* =========================================================
    4. WIDER SCREENS
