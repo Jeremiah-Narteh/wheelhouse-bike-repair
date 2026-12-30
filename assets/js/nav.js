@@ -1,11 +1,4 @@
-/* =========================================================
-   NAV MENU (phones)
-   Shows the hamburger button and opens/closes a drop-down
-   menu. The CSS reads aria-expanded to decide whether the
-   links are shown, so screen readers and the screen agree.
-   On tablet and desktop the CSS hides the button and always
-   shows the links.
-   ========================================================= */
+
 
 const navToggle = document.querySelector(".nav-toggle");
 const siteHeader = document.querySelector(".site-header");
